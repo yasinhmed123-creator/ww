@@ -1,0 +1,5 @@
+{
+  "name": "aaa",
+  "description": "A web application simulating a local second-hand marketplace for Syria, featuring listings, search, filtering, and a chat system, all with a complete Arabic user interface and right-to-left (RTL) layout. It also includes an AI-powered description generator using the Gemini API.",
+  "requestFramePermissions": []
+}
